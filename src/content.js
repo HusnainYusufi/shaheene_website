@@ -6,6 +6,13 @@ export const TRACK_URL = 'https://tracking.shaheene.com/'
 export const SUPPORT_EMAIL = 'support@legendsleepsa.com'
 export const SUPPORT_PHONE = '920031540'
 
+// Link to the Legend Sleep store, used wherever the brand is named as the
+// operator (privacy policy "Who we are" and the footer). Trusted HTML.
+export const LEGEND_SLEEP_LINK = {
+  en: '<a href="https://legendsleepsa.com/en" title="Legend Sleep, hotel mattresses in Saudi Arabia">Legend Sleep</a>',
+  ar: '<a href="https://legendsleepsa.com/ar" title="ليجند سليب، مرتبة سرير فندقية في السعودية">ليجند سليب</a>',
+}
+
 export const content = {
   en: {
     lang: 'en',
@@ -203,7 +210,7 @@ export const content = {
       track: 'Track an order',
       legal: 'Legal',
       contact: 'Contact',
-      rights: 'Legend Sleep. All rights reserved.',
+      rights: 'All rights reserved.', // after the Legend Sleep link
       top: 'Back to top',
     },
   },
@@ -404,7 +411,7 @@ export const content = {
       track: 'تتبّع طلبًا',
       legal: 'الشروط والخصوصية',
       contact: 'تواصل معنا',
-      rights: 'ليجند سليب. جميع الحقوق محفوظة.',
+      rights: 'جميع الحقوق محفوظة.', // after the Legend Sleep link
       top: 'العودة للأعلى',
     },
   },
