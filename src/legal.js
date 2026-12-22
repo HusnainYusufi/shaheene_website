@@ -4,7 +4,7 @@
 // used and shared, security, retention and deletion, and a contact. The
 // delete-account page is the "web link" Play Console asks for.
 // Section bodies are trusted HTML strings.
-import { SUPPORT_EMAIL, SUPPORT_PHONE } from './content.js'
+import { SUPPORT_EMAIL, SUPPORT_PHONE, LEGEND_SLEEP_LINK } from './content.js'
 
 export const EFFECTIVE = { en: '1 November 2026', ar: '1 نوفمبر 2026' }
 
@@ -24,7 +24,7 @@ export const legal = {
         {
           id: 'who',
           h: 'Who we are',
-          body: `<p>Shaheen is the delivery service of <b>Legend Sleep</b> ("we", "us"), Kingdom of Saudi Arabia. This policy covers:</p>
+          body: `<p>Shaheen is the delivery service of <b>${LEGEND_SLEEP_LINK.en}</b> ("we", "us"), Kingdom of Saudi Arabia. This policy covers:</p>
 <ul>
 <li>this website, <b>shaheene.com</b>;</li>
 <li>our order tracking page, <b>tracking.shaheene.com</b>;</li>
@@ -260,7 +260,7 @@ export const legal = {
         {
           id: 'who',
           h: 'من نحن',
-          body: `<p>شاهين هي خدمة التوصيل لدى <b>ليجند سليب</b> ("نحن")، المملكة العربية السعودية. تشمل هذه السياسة:</p>
+          body: `<p>شاهين هي خدمة التوصيل لدى <b>${LEGEND_SLEEP_LINK.ar}</b> ("نحن")، المملكة العربية السعودية. تشمل هذه السياسة:</p>
 <ul>
 <li>هذا الموقع <b dir="ltr">shaheene.com</b>؛</li>
 <li>صفحة تتبّع الطلبات <b dir="ltr">tracking.shaheene.com</b>؛</li>

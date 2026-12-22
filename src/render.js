@@ -1,6 +1,6 @@
 // Renders one full page per language from content.js. Vite calls this through
 // the plugin in vite.config.js for index.html (EN) and ar/index.html (AR).
-import { content, SITE_URL, TRACK_URL, SUPPORT_EMAIL, SUPPORT_PHONE } from './content.js'
+import { content, SITE_URL, TRACK_URL, SUPPORT_EMAIL, SUPPORT_PHONE, LEGEND_SLEEP_LINK } from './content.js'
 import { legal, EFFECTIVE, DELETE_SUBJECT } from './legal.js'
 
 export const LEGAL_PAGES = ['privacy', 'terms', 'delete']
@@ -352,7 +352,7 @@ ${
       </ul>
     </div>
     <div class="footer__base">
-      <p>© ${year} ${esc(t.footer.rights)}</p>
+      <p>© ${year} ${LEGEND_SLEEP_LINK[lang]}. ${esc(t.footer.rights)}</p>
       <a href="#top">${esc(t.footer.top)} ↑</a>
     </div>
   </div>
